@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0001-two-sum) |
 | [0219-contains-duplicate-ii](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0219-contains-duplicate-ii) |
 | [0078-subsets](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0078-subsets) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -56,4 +57,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0172-factorial-trailing-zeroes) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Number Theory
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
