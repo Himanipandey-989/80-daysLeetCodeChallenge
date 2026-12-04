@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0078-subsets) |
+| [0191-number-of-1-bits](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0191-number-of-1-bits) |
 ## Math
 |  |
 | ------- |
@@ -70,4 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Himanipandey-989/80-daysLeetCodeChallenge/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
